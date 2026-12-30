@@ -56,7 +56,7 @@ This is your design vault. Collect great references into your browser tab
 group, then tell the agent "update the vault." The live site is hosted on
 GitHub Pages and republishes on every commit.
 
-**Live site:** `https://localwolfpackai.github.io/claude-chrome-vault/`
+**Live site:** `https://builtbylupo.github.io/claude-chrome-vault/`
 
 ## Licensing
 The code in this repo is the owner's own (MIT-style). Fonts, articles, and
